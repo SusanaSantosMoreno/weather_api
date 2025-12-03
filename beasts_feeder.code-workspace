@@ -1,0 +1,49 @@
+{
+	"folders": [
+		{
+			"name": "beasts_feeder",
+			"path": "../beasts_feeder"
+		},
+		{
+			"name": "beasts_feeder_api",
+			"path": "../beasts_feeder_api"
+		},
+		{
+			"name": "SusanaSantosMoreno.github.io",
+			"path": "../SusanaSantosMoreno.github.io"
+		},
+		{
+			"path": "../PruebaTecnica_SusanaSantosMoreno"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"workbench.colorCustomizations": {
+			"activityBar.activeBackground": "#365163",
+			"activityBar.background": "#365163",
+			"activityBar.foreground": "#e2f1e7",
+			"activityBar.inactiveForeground": "#e2f1e799",
+			"activityBarBadge.background": "#291722",
+			"activityBarBadge.foreground": "#e2f1e7",
+			"commandCenter.border": "#e2f1e799",
+			"sash.hoverBorder": "#365163",
+			"statusBar.background": "#243642",
+			"statusBar.foreground": "#e2f1e7",
+			"statusBarItem.hoverBackground": "#365163",
+			"statusBarItem.remoteBackground": "#243642",
+			"statusBarItem.remoteForeground": "#e2f1e7",
+			"titleBar.activeBackground": "#243642",
+			"titleBar.activeForeground": "#e2f1e7",
+			"titleBar.inactiveBackground": "#24364299",
+			"titleBar.inactiveForeground": "#e2f1e799"
+		},
+		"peacock.color": "243642",
+		"peacock.remoteColor": "243642",
+		"peacock.vslsJoinColor": "E2F1E7",
+		"peacock.vslsShareColor": "E2F1E7",
+		"peacock.darkForegroundColor": "#E2F1E7",
+		"peacock.lightForegroundColor": "#E2F1E7"
+	}
+}
